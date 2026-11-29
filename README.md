@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/IndieGoodies/Dojo/releases/latest">Download for macOS</a>
+  <a href="https://github.com/onmyway133/Dojo/releases/latest">Download for macOS</a>
 </p>
 
 ![All tools](docs/images/home.webp)
@@ -37,7 +37,6 @@ Tools run locally on your Mac; only Public IP goes online. Built with Tauri 2 (R
 ## Docs
 
 - [Development](docs/development.md): requirements, running the app, tests
-- [Release](docs/release.md): signing, notarizing and publishing an update
 - [Contributing](CONTRIBUTING.md): folder layout, adding a tool, the design system
 
 ## License

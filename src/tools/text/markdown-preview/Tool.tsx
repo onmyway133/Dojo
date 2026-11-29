@@ -19,7 +19,7 @@ const language = markdown();
 
 const sample = `# Dojo
 
-A **macOS** toolbox with _58_ tools. See [the repo](https://github.com/indiegoodies/Dojo).
+A **macOS** toolbox with _58_ tools. See [the repo](https://github.com/onmyway133/Dojo).
 
 ## Features
 - [x] Formatters and converters

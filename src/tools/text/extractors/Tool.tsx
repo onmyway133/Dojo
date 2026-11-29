@@ -14,7 +14,7 @@ const kindChoices: Choice<ExtractKind>[] = [
 ];
 
 const sample = `Hi team, ping @ada or mail ada@example.com and ops@dojo.dev.
-Docs: https://github.com/indiegoodies/Dojo and https://example.com/a?b=1.
+Docs: https://github.com/onmyway133/Dojo and https://example.com/a?b=1.
 Servers 10.0.0.12, 10.0.0.13 and 2001:db8::1 answered in 42 ms, 38.5 ms and 120 ms.
 Brand colors #0a84ff and #30d158. #release #macos`;
 

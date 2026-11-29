@@ -45,3 +45,13 @@ CLAUDE.md
 
 # Local agent workspace
 .super/
+
+# Private release tooling (local only)
+fastlane/
+docs/release.md
+.claude/
+.codex/
+.cursor/
+GEMINI.md
+.env
+.env.*

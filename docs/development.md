@@ -22,7 +22,7 @@ Tools that call Rust commands or native APIs (clipboard, files, updater) only wo
 If a Tailwind class in a newly created file doesn't apply, restart the dev server.
 
 Local builds send no analytics: the Sumflare key is only compiled in when `SUMFLARE_APP_KEY` and
-`SUMFLARE_ENDPOINT` are set at build time (see [release.md](release.md)).
+`SUMFLARE_ENDPOINT` are set at build time.
 
 ## Test and build
 
